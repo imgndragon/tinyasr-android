@@ -41,7 +41,7 @@ afterEvaluate {
             register<MavenPublication>("release") {
                 groupId = "com.github.imgndragon"
                 artifactId = "tinyasr-android"
-                version = "0.1.0"
+                version = System.getenv("VERSION") ?: "0.1.1"
                 from(components["release"])
             }
         }

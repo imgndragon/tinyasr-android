@@ -29,7 +29,7 @@ dependencyResolutionManagement {
 Add the dependency to your app's `build.gradle.kts`:
 ```kotlin
 dependencies {
-    implementation("com.github.imgndragon:tinyasr-android:0.1.0")
+    implementation("com.github.imgndragon:tinyasr-android:v0.1.1")
 }
 ```
 
